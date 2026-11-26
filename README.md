@@ -1,4 +1,4 @@
-<h1 align="center">Hola, soy RaulGalera</h1>
+<h1 align="center">Hola, soy Raul Galera</h1>
 <p align="center">Estudiante de 2 DAM (Desarrollo de Aplicaciones Multiplataforma). Me gusta hacer apps que se usen de verdad, desde el movil hasta el servidor.</p>
 
 <p align="center">
